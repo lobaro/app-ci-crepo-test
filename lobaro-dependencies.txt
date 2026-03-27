@@ -1,1 +1,4 @@
-git@github.com:lobaro/util-ci-crepo-test.git ../util-ci-crepo-test 96505726b886808931a19a18e82442a5684877d8
+git@github.com:lobaro/util-ci-crepo-test.git ../util-ci-crepo-test b90ac3432e3a45c8205d661faab45f7cf0227e9e
+git@github.com:lobaro/util-ci-crepo-test.git ../util-ci-crepo-test-behind b90ac3432e3a45c8205d661faab45f7cf0227e9e
+git@github.com:lobaro/util-ci-crepo-test.git ../util-ci-crepo-test-ahead b90ac3432e3a45c8205d661faab45f7cf0227e9e
+git@github.com:lobaro/util-ci-crepo-test.git ../util-ci-crepo-test-both b90ac3432e3a45c8205d661faab45f7cf0227e9e
